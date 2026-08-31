@@ -1,0 +1,888 @@
+/* Configurações gerais */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+
+header {
+    background: #101828;
+    color: white;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: #4f9cff;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #4f9cff;
+}
+
+/* Seção principal */
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1d4ed8
+    );
+
+    color: white;
+}
+
+.hero div {
+    max-width: 750px;
+}
+
+.hero h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Botões */
+
+button {
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    background-color: #4f9cff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2563eb;
+    transform: scale(1.05);
+}
+
+/* Dica */
+
+#dica {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #dbeafe;
+}
+
+/* Conteúdo */
+
+.conteudo {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.conteudo h2,
+.seguranca h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #101828;
+}
+
+/* Cards */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card span {
+    font-size: 40px;
+}
+
+.card h3 {
+    margin: 15px 0;
+    color: #2563eb;
+}
+
+/* Segurança */
+
+.seguranca {
+    padding: 70px 15%;
+    text-align: center;
+    background-color: #e8f1ff;
+}
+
+.seguranca p {
+    max-width: 750px;
+    margin: 0 auto 25px;
+}
+
+#mensagemSeguranca {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #1d4ed8;
+}
+
+/* Rodapé */
+
+footer {
+    background-color: #101828;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Responsividade */
+
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h2 {
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .seguranca {
+        padding: 50px 20px;
+    }
+}
+/* Configurações gerais */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+
+header {
+    background: #101828;
+    color: white;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: #4f9cff;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #4f9cff;
+}
+
+/* Seção principal */
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1d4ed8
+    );
+
+    color: white;
+}
+
+.hero div {
+    max-width: 750px;
+}
+
+.hero h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Botões */
+
+button {
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    background-color: #4f9cff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2563eb;
+    transform: scale(1.05);
+}
+
+/* Dica */
+
+#dica {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #dbeafe;
+}
+
+/* Conteúdo */
+
+.conteudo {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.conteudo h2,
+.seguranca h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #101828;
+}
+
+/* Cards */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card span {
+    font-size: 40px;
+}
+
+.card h3 {
+    margin: 15px 0;
+    color: #2563eb;
+}
+
+/* Segurança */
+
+.seguranca {
+    padding: 70px 15%;
+    text-align: center;
+    background-color: #e8f1ff;
+}
+
+.seguranca p {
+    max-width: 750px;
+    margin: 0 auto 25px;
+}
+
+#mensagemSeguranca {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #1d4ed8;
+}
+
+/* Rodapé */
+
+footer {
+    background-color: #101828;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Responsividade */
+
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h2 {
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .seguranca {
+        padding: 50px 20px;
+    }
+}
+/* Configurações gerais */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+
+header {
+    background: #101828;
+    color: white;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: #4f9cff;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #4f9cff;
+}
+
+/* Seção principal */
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1d4ed8
+    );
+
+    color: white;
+}
+
+.hero div {
+    max-width: 750px;
+}
+
+.hero h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Botões */
+
+button {
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    background-color: #4f9cff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2563eb;
+    transform: scale(1.05);
+}
+
+/* Dica */
+
+#dica {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #dbeafe;
+}
+
+/* Conteúdo */
+
+.conteudo {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.conteudo h2,
+.seguranca h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #101828;
+}
+
+/* Cards */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card span {
+    font-size: 40px;
+}
+
+.card h3 {
+    margin: 15px 0;
+    color: #2563eb;
+}
+
+/* Segurança */
+
+.seguranca {
+    padding: 70px 15%;
+    text-align: center;
+    background-color: #e8f1ff;
+}
+
+.seguranca p {
+    max-width: 750px;
+    margin: 0 auto 25px;
+}
+
+#mensagemSeguranca {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #1d4ed8;
+}
+
+/* Rodapé */
+
+footer {
+    background-color: #101828;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Responsividade */
+
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h2 {
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .seguranca {
+        padding: 50px 20px;
+    }
+}
+/* Configurações gerais */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+
+header {
+    background: #101828;
+    color: white;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: #4f9cff;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #4f9cff;
+}
+
+/* Seção principal */
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1d4ed8
+    );
+
+    color: white;
+}
+
+.hero div {
+    max-width: 750px;
+}
+
+.hero h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Botões */
+
+button {
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    background-color: #4f9cff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2563eb;
+    transform: scale(1.05);
+}
+
+/* Dica */
+
+#dica {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #dbeafe;
+}
+
+/* Conteúdo */
+
+.conteudo {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.conteudo h2,
+.seguranca h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #101828;
+}
+
+/* Cards */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card span {
+    font-size: 40px;
+}
+
+.card h3 {
+    margin: 15px 0;
+    color: #2563eb;
+}
+
+/* Segurança */
+
+.seguranca {
+    padding: 70px 15%;
+    text-align: center;
+    background-color: #e8f1ff;
+}
+
+.seguranca p {
+    max-width: 750px;
+    margin: 0 auto 25px;
+}
+
+#mensagemSeguranca {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #1d4ed8;
+}
+
+/* Rodapé */
+
+footer {
+    background-color: #101828;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Responsividade */
+
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h2 {
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .seguranca {
+        padding: 50px 20px;
+    }
+}
